@@ -37,10 +37,10 @@ git branch adv_v2026.06_6.18.20_2.0.0 origin/lf_v2026.04
 
 git push --set-upstream adv adv_v2026.06_6.18.20_2.0.0
 
-git tag -a adv_v2026.06_6.18.20_2.0.0 \
+git tag -a v2026.06 \
   -m "Advantech v2026.06 6.18.20-2.0.0"
 
-git push adv refs/tags/adv_v2026.06_6.18.20_2.0.0
+git push adv refs/tags/v2026.06
 ```
 
 ## Contributing
