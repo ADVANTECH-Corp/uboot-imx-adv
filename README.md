@@ -8,6 +8,7 @@ for new Advantech development on top of the NXP i.MX U-Boot.
 | Branch | Description |
 |---|---|
 | `lf_v2026.04` | NXP `lf_v2026.04`, imported unchanged (default branch) |
+| `adv_v<version>` | Advantech BSP branch created from the current NXP `lf_v2026.04` commit |
 | `main` | This README only |
 
 ## Origin
@@ -17,6 +18,30 @@ for new Advantech development on top of the NXP i.MX U-Boot.
 | Upstream | https://github.com/nxp-imx/uboot-imx |
 | Released BSP sources | https://github.com/ADVANTECH-Corp/uboot-imx |
 | Base branch | `lf_v2026.04` |
+
+## Release branch SOP
+
+Create every Advantech branch from the current NXP `lf_v2026.04` branch.
+The branch naming convention is `adv_v<version>`.
+
+Example: create `adv_v2026.06_6.18.20_2.0.0`.
+
+```bash
+cd uboot-imx
+
+git remote add adv https://github.com/ADVANTECH-Corp/uboot-imx-adv.git
+
+git fetch origin lf_v2026.04
+
+git branch adv_v2026.06_6.18.20_2.0.0 origin/lf_v2026.04
+
+git push --set-upstream adv adv_v2026.06_6.18.20_2.0.0
+
+git tag -a adv_v2026.06_6.18.20_2.0.0 \
+  -m "Advantech v2026.06 6.18.20-2.0.0"
+
+git push adv refs/tags/adv_v2026.06_6.18.20_2.0.0
+```
 
 ## Contributing
 
