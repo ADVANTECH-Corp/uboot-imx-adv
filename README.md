@@ -23,6 +23,8 @@ for new Advantech development on top of the NXP i.MX U-Boot.
 
 Create every Advantech branch from the current NXP `lf_v2026.04` branch.
 The branch naming convention is `adv_v<version>`.
+Release tags use the U-Boot release format `v<release-version>`; for
+example, `v2026.06`.
 
 Example: create `adv_v2026.06_6.18.20_2.0.0`.
 
